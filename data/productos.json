@@ -1,0 +1,215 @@
+{
+  "categorias": [
+    {
+      "id": 1,
+      "nombre": "Camisas para hombre",
+      "slug": "camisas-hombre",
+      "descripcion": "Camisas y guayaberas con bordado de punto de cruz hecho a mano.",
+      "meta_description": "Camisas bordadas para hombre de Huejutla de Reyes, Hidalgo: punto de cruz hecho a mano en manta de algodón."
+    },
+    {
+      "id": 2,
+      "nombre": "Blusas para mujer",
+      "slug": "blusas-mujer",
+      "descripcion": "Blusas tradicionales huastecas con flores y aves bordadas.",
+      "meta_description": "Blusas bordadas tradicionales de la Huasteca hidalguense, con flores y aves en punto de cruz."
+    },
+    {
+      "id": 3,
+      "nombre": "Camisas para niños",
+      "slug": "camisas-ninos",
+      "descripcion": "Camisitas bordadas para niñas y niños, ideales para fiestas y ferias.",
+      "meta_description": "Camisas bordadas para niños con motivos huastecos. Artesanía de Huejutla de Reyes, Hidalgo."
+    }
+  ],
+  "productos": [
+    {
+      "id": 1,
+      "categoria_id": 1,
+      "nombre": "Camisa Flor de Cempasúchil",
+      "slug": "camisa-flor-cempasuchil",
+      "descripcion": "Camisa de manga corta con flores de cempasúchil bordadas en el pecho y en el ruedo. Bordado en punto de cruz con hilo de colores firmes.",
+      "motivo": "Flor de cempasúchil",
+      "tela": "Manta de algodón",
+      "precio": 890.0,
+      "imagen": "camisa-flor-cempasuchil.webp",
+      "alt_imagen": "Camisa blanca bordada con flores de cempasúchil en punto de cruz",
+      "title_imagen": "Camisa Flor de Cempasúchil, bordado de Huejutla",
+      "meta_title": "Camisa bordada Flor de Cempasúchil | Huejutla de Reyes",
+      "meta_description": "Camisa tradicional con flores de cempasúchil en punto de cruz, hecha a mano en Huejutla de Reyes, Hidalgo.",
+      "destacado": true,
+      "tallas": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "existencias_demo": {
+        "XL": 2
+      }
+    },
+    {
+      "id": 2,
+      "categoria_id": 1,
+      "nombre": "Camisa Colibrí Huasteco",
+      "slug": "camisa-colibri-huasteco",
+      "descripcion": "Camisa negra con una hilera de colibríes bordados en el canesú y grecas en el ruedo. Una pieza para ferias, bodas y fiestas patronales.",
+      "motivo": "Colibrí",
+      "tela": "Manta de algodón teñida",
+      "precio": 1050.0,
+      "imagen": "camisa-colibri-huasteco.webp",
+      "alt_imagen": "Camisa negra con colibríes bordados en colores amarillo, turquesa y blanco",
+      "title_imagen": "Camisa Colibrí Huasteco, bordado a mano",
+      "meta_title": "Camisa bordada Colibrí Huasteco | Artesanía de Hidalgo",
+      "meta_description": "Camisa negra con colibríes bordados a mano en punto de cruz. Artesanía de la Huasteca hidalguense.",
+      "destacado": true,
+      "tallas": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "existencias_demo": {
+        "S": 0
+      }
+    },
+    {
+      "id": 3,
+      "categoria_id": 1,
+      "nombre": "Camisa Diamante Xóchitl",
+      "slug": "camisa-diamante-xochitl",
+      "descripcion": "Camisa clara con diamantes y flores bordados en tonos azul, magenta y turquesa. Corte cómodo para clima cálido.",
+      "motivo": "Diamante y flor",
+      "tela": "Manta de algodón",
+      "precio": 920.0,
+      "imagen": "camisa-diamante-xochitl.webp",
+      "alt_imagen": "Camisa clara con diamantes bordados en azul, magenta y turquesa",
+      "title_imagen": "Camisa Diamante Xóchitl, bordado tradicional",
+      "meta_title": "Camisa bordada Diamante Xóchitl | Huejutla",
+      "meta_description": "Camisa con diamantes bordados en punto de cruz, tradición textil de Huejutla de Reyes, Hidalgo.",
+      "destacado": false,
+      "tallas": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "existencias_demo": {}
+    },
+    {
+      "id": 4,
+      "categoria_id": 1,
+      "nombre": "Guayabera Greca Huasteca",
+      "slug": "camisa-guayabera-greca",
+      "descripcion": "Guayabera ligera con grecas bordadas en el frente y las mangas. Fresca, formal y de manufactura artesanal.",
+      "motivo": "Greca",
+      "tela": "Manta de algodón",
+      "precio": 1180.0,
+      "imagen": "camisa-guayabera-greca.webp",
+      "alt_imagen": "Guayabera de manta con grecas bordadas en magenta, amarillo y turquesa",
+      "title_imagen": "Guayabera Greca Huasteca bordada a mano",
+      "meta_title": "Guayabera bordada Greca Huasteca | Hidalgo",
+      "meta_description": "Guayabera con grecas bordadas a mano en manta de algodón. Hecha por artesanas de la Huasteca.",
+      "destacado": false,
+      "tallas": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "existencias_demo": {}
+    },
+    {
+      "id": 5,
+      "categoria_id": 2,
+      "nombre": "Blusa Bordada Floral",
+      "slug": "blusa-bordada-floral",
+      "descripcion": "Blusa de manta con flores bordadas en punto de cruz en canesú y mangas. Un clásico del vestir huasteco.",
+      "motivo": "Flores",
+      "tela": "Manta de algodón",
+      "precio": 980.0,
+      "imagen": "blusa-bordada-floral.webp",
+      "alt_imagen": "Blusa blanca con flores bordadas en punto de cruz magenta, amarillo y morado",
+      "title_imagen": "Blusa Bordada Floral de la Huasteca",
+      "meta_title": "Blusa bordada floral tradicional | Huejutla de Reyes",
+      "meta_description": "Blusa tradicional huasteca con flores en punto de cruz, bordada a mano en Huejutla de Reyes.",
+      "destacado": true,
+      "tallas": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "existencias_demo": {}
+    },
+    {
+      "id": 6,
+      "categoria_id": 2,
+      "nombre": "Blusa Negra Aves",
+      "slug": "blusa-negra-aves",
+      "descripcion": "Blusa negra con aves bordadas en colores vivos. El contraste del fondo oscuro hace resaltar cada puntada.",
+      "motivo": "Aves",
+      "tela": "Manta teñida",
+      "precio": 1100.0,
+      "imagen": "blusa-negra-aves.webp",
+      "alt_imagen": "Blusa negra con aves bordadas en magenta, turquesa y blanco",
+      "title_imagen": "Blusa Negra Aves, bordado huasteco",
+      "meta_title": "Blusa negra bordada con aves | Artesanía de Hidalgo",
+      "meta_description": "Blusa negra con aves bordadas a mano en punto de cruz. Tradición textil de la Huasteca.",
+      "destacado": false,
+      "tallas": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "existencias_demo": {}
+    },
+    {
+      "id": 7,
+      "categoria_id": 3,
+      "nombre": "Camisa Niño Colibrí",
+      "slug": "camisa-nino-colibri",
+      "descripcion": "Camisita para niño con colibríes bordados. Tela suave y costuras reforzadas para el juego diario.",
+      "motivo": "Colibrí",
+      "tela": "Manta suave de algodón",
+      "precio": 520.0,
+      "imagen": "camisa-nino-colibri.webp",
+      "alt_imagen": "Camisa infantil blanca con colibríes bordados en turquesa y amarillo",
+      "title_imagen": "Camisa infantil Colibrí bordada",
+      "meta_title": "Camisa bordada para niño Colibrí | Huejutla",
+      "meta_description": "Camisa infantil con colibríes bordados a mano. Artesanía de Huejutla de Reyes, Hidalgo.",
+      "destacado": false,
+      "tallas": [
+        "4",
+        "6",
+        "8",
+        "10"
+      ],
+      "existencias_demo": {}
+    },
+    {
+      "id": 8,
+      "categoria_id": 3,
+      "nombre": "Camisa Niña Flores",
+      "slug": "camisa-nino-flores",
+      "descripcion": "Camisita para niña con flores de colores en el pecho. Ideal para ferias y fiestas de la región.",
+      "motivo": "Flores",
+      "tela": "Manta suave de algodón",
+      "precio": 540.0,
+      "imagen": "camisa-nino-flores.webp",
+      "alt_imagen": "Camisa infantil blanca con flores bordadas en magenta y amarillo",
+      "title_imagen": "Camisa infantil de flores bordada",
+      "meta_title": "Camisa bordada para niña con flores | Hidalgo",
+      "meta_description": "Camisa infantil con flores en punto de cruz hecha a mano en la Huasteca hidalguense.",
+      "destacado": false,
+      "tallas": [
+        "4",
+        "6",
+        "8",
+        "10"
+      ],
+      "existencias_demo": {}
+    }
+  ]
+}

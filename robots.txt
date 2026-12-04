@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /admin.html
+Disallow: /login.html
+Disallow: /registro.html
+Disallow: /mis-compras.html
+Disallow: /checkout.html
+Disallow: /pago-demo.html
+Sitemap: https://TU-USUARIO.github.io/TU-REPOSITORIO/sitemap.xml
